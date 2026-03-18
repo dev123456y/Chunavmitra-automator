@@ -1,1 +1,0 @@
-# Chunavmitra-automator
